@@ -12,15 +12,15 @@ Contact: sani@drinksbyneat.com. Book a 15-minute call at https://calendly.com/dr
 
 ## Pages
 
-- [Home](https://drinksbyneat.com/): Drinks By Neat — beverage programs and Neat AI, based in New York
-- [Services](https://drinksbyneat.com/services/): Bar consulting services hub — openings, refreshes, prep-lab, white-label/RTD, brand advocacy, advisory retainer — linking out to the page for each hire
-- [Beverage consultant](https://drinksbyneat.com/beverage-consultant/): Beverage consultant in New York City for restaurants, bars, and drinks programs. Hotel work is on the hotel bar consultant page
-- [Bar consultant](https://drinksbyneat.com/bar-consultant/): Bar consultant for full operations — pour cost, prep, suppliers, training
-- [Bar consultant NYC](https://drinksbyneat.com/bar-consultant-nyc/): New York bar consulting for bars and restaurants
+- [Home](https://drinksbyneat.com/): Drinks By Neat — NYC bar consultants and beverage programs, plus Neat AI, based in New York
+- [Services](https://drinksbyneat.com/services/): NYC bar consulting services hub — openings, refreshes, cocktail prep lab, white-label/RTD, brand advocacy, advisory retainer — linking out to the page for each hire
+- [Beverage consultant](https://drinksbyneat.com/beverage-consultant/): Beverage consultant in New York (NYC) for restaurants, bars, and hotels. Full program: cocktails, spirits, wine and beer, non-alcoholic, coffee and tea where the room serves them. Hotel operations detail is on the hotel bar consultant page
+- [Bar consultant](https://drinksbyneat.com/bar-consultant/): Bar consultants for the United States — on-site visits, remote program development, and training trips. All 50 states listed. No offices outside New York
+- [Bar consultant NYC](https://drinksbyneat.com/bar-consultant-nyc/): Bar consulting in New York City — boroughs, hotel districts, and the shape of an engagement. The full drinks program is the beverage consultant page
 - [Hotel bar consultant](https://drinksbyneat.com/hotel-bar-consultant/): The hotel bar consultant page — NYC openings and running properties
 - [Cocktail consultant](https://drinksbyneat.com/cocktail-consultant/): Cocktail menu consultant in New York City — menus, specs, and training. Fees are scoped off this page
 - [Bar program development](https://drinksbyneat.com/bar-program-development/): NYC bar program development — openings and refreshes
-- [Prep-lab](https://drinksbyneat.com/prep-lab/): Centralized bar production design and build
+- [Prep-lab](https://drinksbyneat.com/prep-lab/): Cocktail prep lab design and build — the service page for the room. The station checklist is the how-to note
 - [RTD / bottled cocktails](https://drinksbyneat.com/rtd-bottled-cocktails/): Hotel bottled cocktail program consulting — recipe to co-packer, not a product supplier
 - [Work](https://drinksbyneat.com/work/): Case studies with a public record
 - [Lost & Found Drinkery](https://drinksbyneat.com/work/lost-and-found/): World's 50 Best #25, Nicosia
@@ -36,7 +36,18 @@ Contact: sani@drinksbyneat.com. Book a 15-minute call at https://calendly.com/dr
 
 ## Notes for operators
 
-- [How to set up a cocktail prep lab](https://drinksbyneat.com/blog/how-to-set-up-a-cocktail-prep-lab/): Equipment checklist, batching workflow, labeling, storage, and safety. The designed-room engagement is the prep-lab page
+- [How to set up a cocktail prep lab](https://drinksbyneat.com/blog/how-to-set-up-a-cocktail-prep-lab/): Station guide — equipment checklist, batching workflow, labeling, storage, and safety. The designed-room engagement is the cocktail prep lab page
+
+## Markets
+
+State pages are bar consulting context for a handful of hospitality markets. They are not local offices. Every other state is listed on the national bar consultant page.
+
+- [California](https://drinksbyneat.com/bar-consultant/california/): Los Angeles, San Francisco, San Diego, wine country. ABC quota licenses, at a high level
+- [Florida](https://drinksbyneat.com/bar-consultant/florida/): Miami, Orlando, Tampa, and the winter-versus-year-round split
+- [Texas](https://drinksbyneat.com/bar-consultant/texas/): Austin, Houston, Dallas, San Antonio. On-site work has been done in Austin. No Texas office
+- [Illinois](https://drinksbyneat.com/bar-consultant/illinois/): Chicago first — local license, moratoria, a short patio season
+- [Nevada](https://drinksbyneat.com/bar-consultant/nevada/): Las Vegas and Reno. Liquor is local. Gaming licensure is not this work
+- [Louisiana](https://drinksbyneat.com/bar-consultant/louisiana/): New Orleans and Baton Rouge. Quarter service, festival calendar, no local office
 - [How much does a bar consultant cost?](https://drinksbyneat.com/blog/bar-consultant-cost/): 2026 market ranges and what drives price, plus a FAQ on how to read a proposal. Ranges are unchanged
 - [Opening a hotel bar](https://drinksbyneat.com/blog/opening-a-hotel-bar/): 16-week timeline, NYC liquor-license overview, OS&E, F&B director RACI
 - [Hotel pour cost](https://drinksbyneat.com/blog/pour-cost-guide/): How GMs calculate pour cost, variance vs pour cost, seven margin levers

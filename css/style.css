@@ -797,3 +797,9 @@ h1 em, h2 em, h3 em, .brand-em {
 }
 .toc-list a:hover { color: var(--accent-deep); }
 .toc-list span { color: var(--ink-soft); font-size: var(--text-xs); letter-spacing: 0.06em; text-transform: uppercase; font-weight: 600; white-space: nowrap; }
+
+.state-groups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem 2rem; margin-top: 1.75rem; }
+@media (max-width: 58rem) { .state-groups { grid-template-columns: 1fr; } }
+.state-groups h3 { font-family: var(--font-body); font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; margin-bottom: 0.45rem; }
+.state-groups ul { list-style: none; padding: 0; margin: 0; }
+.state-groups li { padding: 0.12rem 0; color: var(--ink-soft); }
