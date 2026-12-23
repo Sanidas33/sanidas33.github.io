@@ -26,7 +26,7 @@
   <link rel="canonical" href="https://drinksbyneat.com/" />
   <script defer data-domain="drinksbyneat.com" src="https://plausible.io/js/script.js"></script>
   <script defer src="/js/events.js"></script>
-  <link rel="stylesheet" href="/css/spectacle.css?v=20261223e" />
+  <link rel="stylesheet" href="/css/spectacle.css?v=20261223f" />
   <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/assets/images/favicon.ico" sizes="48x48" />
   <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
@@ -226,6 +226,14 @@
       </div>
             <p class="hero__proof">World&rsquo;s 50 Best Bars #25 · two-time Tales of the Cocktail nominee</p>
           </div>
+          <figure class="sx-hero__plate" aria-hidden="true">
+            <span class="sx-hero__plate-rule"><i>Plate I</i></span>
+            <picture>
+                <source type="image/avif" srcset="/img/home/engraving-plate-560.avif 560w, /img/home/engraving-plate.avif 945w" sizes="(min-width: 48rem) 30rem, 78vw" />
+                <source type="image/webp" srcset="/img/home/engraving-plate-560.webp 560w, /img/home/engraving-plate.webp 945w" sizes="(min-width: 48rem) 30rem, 78vw" />
+                <img src="/img/home/engraving-plate.webp" alt="" width="945" height="709" loading="lazy" decoding="async" />
+              </picture>
+          </figure>
         </div>
       </div>
     </section>
@@ -242,6 +250,16 @@
         <div class="sx-story__grid">
           <aside class="sx-story__aside">
             <nav class="sx-story__pin" aria-label="Chapters">
+              <figure class="sx-gaugeglass" aria-hidden="true">
+                <picture>
+                  <source type="image/avif" srcset="/img/home/engraving-glass-220.avif 220w, /img/home/engraving-glass.avif 343w" sizes="9rem" />
+                  <source type="image/webp" srcset="/img/home/engraving-glass-220.webp 220w, /img/home/engraving-glass.webp 343w" sizes="9rem" />
+                  <img src="/img/home/engraving-glass.webp" alt="" width="343" height="709" loading="lazy" decoding="async" />
+                </picture>
+                <ol class="sx-gaugeglass__marks">
+                  <li><span>V</span></li><li><span>IV</span></li><li><span>III</span></li><li><span>II</span></li><li><span>I</span></li>
+                </ol>
+              </figure>
               <ol class="sx-story__index">
                 <li data-for="ch-1"><a href="#ch-1"><span>01</span>Brief</a></li>
                 <li data-for="ch-2"><a href="#ch-2"><span>02</span>Build</a></li>
@@ -293,9 +311,7 @@
                 <h2 id="studio-title">The room, the lab, <em>the shift.</em></h2>
                 <p>What a project looks like from the inside: the room that gets built, the prep lab that feeds it, and the team that runs it during service.</p>
               </header>
-              <p class="eyebrow">What you get</p>
-              <h2>Three things, delivered <em>every time.</em></h2>
-              <figure class="sx-spec rv">
+              <figure class="sx-spec sx-spec--photo rv">
                 <div class="sx-spec__photo">
                 <figure class="frame frame--placeholder ">
               <!-- PHOTO SLOT: overwrite /img/home/studio-prep-lab(-600).avif|.webp — 4:5, 1200×1500 + 600×750, then delete "frame--placeholder". -->
@@ -308,22 +324,47 @@
                 <p class="sx-cap sx-mono">The prep lab</p>
                 </div>
               </figure>
+              <p class="eyebrow">What you get</p>
+              <h2>Three things, delivered <em>every time.</em></h2>
+              <div class="sx-spec sx-spec--plate rv">
+              <figure class="sx-plate">
+                  <picture>
+                <source type="image/avif" srcset="/img/home/engraving-plate-560.avif 560w, /img/home/engraving-plate.avif 945w" sizes="(min-width: 64rem) 34rem, (min-width: 48rem) 60vw, 92vw" />
+                <source type="image/webp" srcset="/img/home/engraving-plate-560.webp 560w, /img/home/engraving-plate.webp 945w" sizes="(min-width: 64rem) 34rem, (min-width: 48rem) 60vw, 92vw" />
+                <img src="/img/home/engraving-plate.webp" alt="" width="945" height="709" loading="lazy" decoding="async" />
+              </picture>
+                  <svg class="sx-plate__notes" viewBox="0 0 1000 750" aria-hidden="true" focusable="false">
+                    <g class="sx-plate__lead">
+                      <path d="M196 330 L96 214 L40 214" /><circle cx="196" cy="330" r="5" />
+                      <path d="M812 286 L912 196 L960 196" /><circle cx="812" cy="286" r="5" />
+                      <path d="M560 540 L912 540 L960 540" /><circle cx="560" cy="540" r="5" />
+                    </g>
+                    <g class="sx-plate__fig">
+                      <text x="40" y="196">Fig. I</text>
+                      <text x="960" y="178" text-anchor="end">Fig. II</text>
+                      <text x="960" y="522" text-anchor="end">Fig. III</text>
+                    </g>
+                  </svg>
+                  <ol class="sx-plate__figs" aria-hidden="true"><li>Fig. I</li><li>Fig. II</li><li>Fig. III</li></ol>
+                  <figcaption class="sx-cap">Coupe, mixing glass and bar spoon, jigger</figcaption>
+                </figure>
               <div class="sx-specrows">
             <article class="sx-specrow rv">
-              <p class="sx-mono">Spec 01</p>
+              <p class="sx-mono"><span class="sx-fig">Fig. I</span> · Spec 01</p>
               <h3>A menu people talk about</h3>
               <p>Rooms this practice has built made the World&rsquo;s 50 Best list nine years running and became national names within a year of opening. Short menus, strong point of view, drinks the press can&rsquo;t ignore.</p>
             </article>
             <article class="sx-specrow rv">
-              <p class="sx-mono">Spec 02</p>
+              <p class="sx-mono"><span class="sx-fig">Fig. II</span> · Spec 02</p>
               <h3>Margins that behave</h3>
               <p>Every recipe costed. Pour-cost targets on every drink. Batching, clarification, and prep workflows treated as a margin strategy — consistency at volume is what pays for the technique.</p>
             </article>
             <article class="sx-specrow rv">
-              <p class="sx-mono">Spec 03</p>
+              <p class="sx-mono"><span class="sx-fig">Fig. III</span> · Spec 03</p>
               <h3>A team that owns it</h3>
               <p>Spec books, SOPs, and train-the-trainer built into every engagement. The program is finished when your team runs it without us — and you own every document we make.</p>
             </article>
+              </div>
               </div>
             </article>
 
