@@ -26,7 +26,7 @@
   <link rel="canonical" href="https://drinksbyneat.com/" />
   <script defer data-domain="drinksbyneat.com" src="https://plausible.io/js/script.js"></script>
   <script defer src="/js/events.js"></script>
-  <link rel="stylesheet" href="/css/spectacle.css?v=20261223d" />
+  <link rel="stylesheet" href="/css/spectacle.css?v=20261223e" />
   <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/assets/images/favicon.ico" sizes="48x48" />
   <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
@@ -212,8 +212,6 @@
   <main id="main">
 
     <section class="sx-hero hero">
-      <div class="sx-hero__bg" aria-hidden="true"></div>
-      <canvas class="sx-hero__canvas" id="pour" aria-hidden="true"></canvas>
       <div class="sx-hero__inner">
         <div class="sx-hero__top">
           <p class="eyebrow">Beverage consultancy · Neat AI · New York</p>
@@ -228,14 +226,10 @@
       </div>
             <p class="hero__proof">World&rsquo;s 50 Best Bars #25 · two-time Tales of the Cocktail nominee</p>
           </div>
-          <a class="sx-scrollcue" href="#story"><span class="sx-mono">Scroll</span><i aria-hidden="true"></i></a>
         </div>
       </div>
     </section>
 
-    <div class="sx-marquee" aria-hidden="true">
-      <div class="sx-marquee__track"><span>Opening Beverage Program</span><i>/</i><span>Program Refresh</span><i>/</i><span>Prep-Lab Design &amp; Build</span><i>/</i><span>White-Label &amp; RTD Development</span><i>/</i><span>Brand Advocacy &amp; Education</span><i>/</i><span>Advisory Retainer</span><i>/</i><span>Neat AI</span><i>/</i><span>Opening Beverage Program</span><i>/</i><span>Program Refresh</span><i>/</i><span>Prep-Lab Design &amp; Build</span><i>/</i><span>White-Label &amp; RTD Development</span><i>/</i><span>Brand Advocacy &amp; Education</span><i>/</i><span>Advisory Retainer</span><i>/</i><span>Neat AI</span><i>/</i></div>
-    </div>
 
     <section class="sx-story" id="story">
       <div class="sx-wrap">
@@ -246,35 +240,17 @@
         </header>
 
         <div class="sx-story__grid">
-          <aside class="sx-story__aside" aria-hidden="true">
-            <div class="sx-story__pin">
-            <svg class="sx-glass" viewBox="0 0 240 300" role="presentation" focusable="false">
-              <defs>
-                <clipPath id="glassClip"><path d="M34 40 L206 40 L194 276 Q193 284 185 284 L55 284 Q47 284 46 276 Z" /></clipPath>
-                <linearGradient id="spirit" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stop-color="#e0703f" /><stop offset=".25" stop-color="#b23f25" /><stop offset="1" stop-color="#5e1a10" />
-                </linearGradient>
-              </defs>
-              <g clip-path="url(#glassClip)">
-                <g class="sx-glass__liquid">
-                  <rect x="20" y="40" width="200" height="250" fill="url(#spirit)" />
-                  <path class="sx-glass__wave" d="M0 40 Q30 33 60 40 T120 40 T180 40 T240 40 T300 40 V48 H0 Z" fill="#f2a77e" opacity=".6" />
-                </g>
-                <rect class="sx-glass__ice" x="88" y="120" width="62" height="58" rx="8" transform="rotate(-12 119 149)" />
-              </g>
-              <path class="sx-glass__outline" d="M34 40 L206 40 L194 276 Q193 284 185 284 L55 284 Q47 284 46 276 Z M46 252 L194 252" />
-              <g class="sx-glass__ticks"><path d="M210 92 h10 M210 144 h10 M210 196 h10 M210 248 h10" /></g>
-            </svg>
+          <aside class="sx-story__aside">
+            <nav class="sx-story__pin" aria-label="Chapters">
               <ol class="sx-story__index">
-                <li data-for="ch-1"><span>01</span>Brief</li>
-                <li data-for="ch-2"><span>02</span>Build</li>
-                <li data-for="ch-3"><span>03</span>Menu</li>
-                <li data-for="ch-4"><span>04</span>Service</li>
-                <li data-for="ch-5"><span>05</span>Result</li>
+                <li data-for="ch-1"><a href="#ch-1"><span>01</span>Brief</a></li>
+                <li data-for="ch-2"><a href="#ch-2"><span>02</span>Build</a></li>
+                <li data-for="ch-3"><a href="#ch-3"><span>03</span>Menu</a></li>
+                <li data-for="ch-4"><a href="#ch-4"><span>04</span>Service</a></li>
+                <li data-for="ch-5"><a href="#ch-5"><span>05</span>Result</a></li>
               </ol>
-            </div>
+            </nav>
           </aside>
-          <div class="sx-story__rail" aria-hidden="true"><i></i></div>
 
           <div class="sx-story__chapters">
 
@@ -331,16 +307,6 @@
             </figure>
                 <p class="sx-cap sx-mono">The prep lab</p>
                 </div>
-                <svg class="sx-spec__lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-                  <path pathLength="1" d="M38 22 L58 22 L64 16" /><circle cx="38" cy="22" r=".9" />
-                  <path pathLength="1" d="M30 50 L58 50 L64 46" /><circle cx="30" cy="50" r=".9" />
-                  <path pathLength="1" d="M44 76 L58 76 L64 76" /><circle cx="44" cy="76" r=".9" />
-                </svg>
-                <ul class="sx-spec__notes sx-mono" aria-hidden="true">
-                  <li><b>01</b>Every recipe costed</li>
-                  <li><b>02</b>Pour-cost targets on every drink</li>
-                  <li><b>03</b>Batching, clarification, prep workflows</li>
-                </ul>
               </figure>
               <div class="sx-specrows">
             <article class="sx-specrow rv">
@@ -435,34 +401,34 @@
             </figure>
                 <p class="sx-cap sx-mono">During service</p>
                 </div>
-                <div class="sx-tickets">
-            <article class="sx-ticket" style="--r:-1.6deg">
-              <p class="sx-ticket__no" aria-hidden="true">#01</p>
+                <div class="sx-modules">
+            <article class="sx-module rv">
+              <p class="sx-module__no" aria-hidden="true">#01</p>
               <h3>Guest Communication</h3>
               <p>Answers in the house voice: hours, menus, amenities, dietary notes. Escalates what a bot shouldn&rsquo;t touch.</p>
             </article>
-            <article class="sx-ticket" style="--r:1.1deg">
-              <p class="sx-ticket__no" aria-hidden="true">#02</p>
+            <article class="sx-module rv">
+              <p class="sx-module__no" aria-hidden="true">#02</p>
               <h3>Booking &amp; Inquiry</h3>
               <p>Captures inquiries, routes reservations, follows up on holds. The inbox stops being a graveyard.</p>
             </article>
-            <article class="sx-ticket" style="--r:-0.7deg">
-              <p class="sx-ticket__no" aria-hidden="true">#03</p>
+            <article class="sx-module rv">
+              <p class="sx-module__no" aria-hidden="true">#03</p>
               <h3>Staff Knowledge Copilot</h3>
               <p>Specs, SOPs, allergen notes, and house standards at the bartender&rsquo;s shoulder.</p>
             </article>
-            <article class="sx-ticket" style="--r:1.8deg">
-              <p class="sx-ticket__no" aria-hidden="true">#04</p>
+            <article class="sx-module rv">
+              <p class="sx-module__no" aria-hidden="true">#04</p>
               <h3>Hotel Upsell</h3>
               <p>F&amp;B and experience offers at the right moment in the stay — written like a concierge, not a banner.</p>
             </article>
-            <article class="sx-ticket" style="--r:-1.2deg">
-              <p class="sx-ticket__no" aria-hidden="true">#05</p>
+            <article class="sx-module rv">
+              <p class="sx-module__no" aria-hidden="true">#05</p>
               <h3>Loyalty &amp; Feedback</h3>
               <p>Post-stay and post-serve loops that catch the complaint before it becomes a review.</p>
             </article>
-            <article class="sx-ticket" style="--r:0.6deg">
-              <p class="sx-ticket__no" aria-hidden="true">#06</p>
+            <article class="sx-module rv">
+              <p class="sx-module__no" aria-hidden="true">#06</p>
               <h3>Analytics</h3>
               <p>What guests asked, what staff needed, where service leaks. Reporting a GM can read in five minutes.</p>
             </article>
@@ -795,6 +761,6 @@
     });
   </script>
 
-  <script defer src="/js/spectacle.js?v=20261223d"></script>
+  <script defer src="/js/spectacle.js?v=20261223e"></script>
 </body>
 </html>
