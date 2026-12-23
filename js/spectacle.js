@@ -14,6 +14,8 @@
       es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
     }, { rootMargin: '0px 0px -8% 0px' });
     rv.forEach(function (el) { if (el.getBoundingClientRect().top < w.innerHeight) el.classList.add('is-in'); io.observe(el); });
+    /* Safety: never leave text hidden (crawlers, odd viewports) */
+    setTimeout(function () { rv.forEach(function (el) { el.classList.add('is-in'); }); io.disconnect(); }, 3000);
   }
 
   /* 2. Story: glass fill fallback + active chapter */
