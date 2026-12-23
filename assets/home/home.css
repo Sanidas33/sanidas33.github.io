@@ -112,6 +112,7 @@ body.home .site-header__cta {
   border-bottom: 1px solid var(--ink);
   text-decoration: none;
 }
+body.home .site-nav .nav-book { display: none; }
 body.home .nav-toggle span,
 body.home .nav-toggle span::before,
 body.home .nav-toggle span::after { background: var(--ink); }
@@ -141,6 +142,7 @@ body.home .nav-toggle span::after { background: var(--ink); }
     padding: 0.75rem 0;
     border-bottom: 1px solid var(--hair);
   }
+  body.home .site-nav .nav-book { display: block; }
 }
 
 /* Layout */
@@ -381,7 +383,7 @@ body.home .home-hero h1 {
 }
 .works {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 1.25rem;
 }
 .works img {
