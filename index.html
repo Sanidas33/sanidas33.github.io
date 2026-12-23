@@ -26,7 +26,7 @@
   <link rel="canonical" href="https://drinksbyneat.com/" />
   <script defer data-domain="drinksbyneat.com" src="https://plausible.io/js/script.js"></script>
   <script defer src="/js/events.js"></script>
-  <link rel="stylesheet" href="/css/lux.css" />
+  <link rel="stylesheet" href="/css/spectacle.css?v=20261223b" />
   <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/assets/images/favicon.ico" sizes="48x48" />
   <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
@@ -187,7 +187,8 @@
 }
   </script>
 </head>
-<body class="lux">
+<body class="sx">
+  <script>document.documentElement.classList.add('sx-js')</script>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
@@ -210,410 +211,463 @@
 
   <main id="main">
 
-    <!-- Hero: text-first; LCP is the H1 or the existing hero photo (preloaded via fetchpriority). -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
+    <section class="sx-hero hero">
+      <div class="sx-hero__bg" aria-hidden="true"></div>
+      <canvas class="sx-hero__canvas" id="pour" aria-hidden="true"></canvas>
+      <div class="sx-hero__inner">
+        <div class="sx-hero__top">
           <p class="eyebrow">Beverage consultancy · Neat AI · New York</p>
-          <h1>Menus that win awards. Systems the team can <em>run without you.</em></h1>
-          <p class="hero__sub">Drinks By Neat is two practices under one operator. Beverage programs for hotels, restaurants, bars, and drinks brands — and Neat AI, the guest and staff systems built for the same rooms. The proof is public: a program that reached #25 in the World&rsquo;s 50 Best Bars. In the city, the full drinks program is the work of a <a class="text-link" href="/beverage-consultant/">beverage consultant in New York</a>.</p>
-          <div class="hero__cta">
+          <p class="sx-mono sx-coords" aria-hidden="true">40.7128° N — 74.0060° W</p>
+        </div>
+        <h1>Menus that win awards. Systems the team can <em>run without you.</em></h1>
+        <div class="sx-hero__foot">
+          <div class="sx-hero__copy">
+            <p class="hero__sub">Drinks By Neat is two practices under one operator. Beverage programs for hotels, restaurants, bars, and drinks brands — and Neat AI, the guest and staff systems built for the same rooms. The proof is public: a program that reached #25 in the World&rsquo;s 50 Best Bars. In the city, the full drinks program is the work of a <a class="text-link" href="/beverage-consultant/">beverage consultant in New York</a>.</p>
+            <div class="hero__cta">
         <a class="btn btn--solid" href="https://calendly.com/drinksbyneat/15" target="_blank" rel="noopener">Book a 15-minute call</a>
         <a class="btn btn--outline" href="/work/">See the work</a>
       </div>
-          <p class="hero__proof">World&rsquo;s 50 Best Bars #25 · two-time Tales of the Cocktail nominee</p>
-        </div>
-        <div class="hero__media">
-          <!-- PHOTO SLOT (hero): currently the existing hero-stir photo. To swap, replace /assets/images/hero-stir*.webp/.jpg or point this <picture> at /img/home/hero(-800|-1200).avif|.webp (1600×2000, 4:5). -->
-          <figure class="frame frame--brass">
-            <picture>
-        <source type="image/webp" srcset="/assets/images/hero-stir-800.webp 800w, /assets/images/hero-stir-1200.webp 1200w, /assets/images/hero-stir.webp 1600w" sizes="(max-width: 58rem) calc(100vw - 2.5rem), 30rem" />
-        <img src="/assets/images/hero-stir.jpg" alt="Bartender stirring a cocktail in a crystal mixing glass" width="1600" height="995" fetchpriority="high" decoding="async" />
-      </picture>
-          </figure>
+            <p class="hero__proof">World&rsquo;s 50 Best Bars #25 · two-time Tales of the Cocktail nominee</p>
+          </div>
+          <a class="sx-scrollcue" href="#story"><span class="sx-mono">Scroll</span><i aria-hidden="true"></i></a>
         </div>
       </div>
     </section>
 
-    <div class="proof" aria-label="Track record">
-      <div class="proof__inner">
-        <div class="proof__item">
-          <strong>#25 in the world</strong>
-          <span>World&rsquo;s 50 Best Bars, 2018 — a program built and run from behind the bar</span>
-        </div>
-        <div class="proof__item">
-          <strong>9 straight years</strong>
-          <span>on the World&rsquo;s 50 Best lists, 2015&ndash;2023 — the only Cypriot bar ever listed</span>
-        </div>
-        <div class="proof__item">
-          <strong>2&times; Tales Top 10</strong>
-          <span>Spirited Awards nominations in a single year — Cocktail Bar &amp; Bar Team, 2018</span>
-        </div>
-        <div class="proof__item">
-          <strong>3 continents</strong>
-          <span>programs delivered in New York, Austin, Nicosia, and Abu Dhabi</span>
-        </div>
-      </div>
+    <div class="sx-marquee" aria-hidden="true">
+      <div class="sx-marquee__track"><span>Opening Beverage Program</span><i>✦</i><span>Program Refresh</span><i>✦</i><span>Prep-Lab Design &amp; Build</span><i>✦</i><span>White-Label &amp; RTD Development</span><i>✦</i><span>Brand Advocacy &amp; Education</span><i>✦</i><span>Advisory Retainer</span><i>✦</i><span>Neat AI</span><i>✦</i><span>Opening Beverage Program</span><i>✦</i><span>Program Refresh</span><i>✦</i><span>Prep-Lab Design &amp; Build</span><i>✦</i><span>White-Label &amp; RTD Development</span><i>✦</i><span>Brand Advocacy &amp; Education</span><i>✦</i><span>Advisory Retainer</span><i>✦</i><span>Neat AI</span><i>✦</i></div>
     </div>
 
-    <section class="section">
-      <div class="container">
-        <div class="section-head">
-        <p class="eyebrow">The practice</p>
-        <h2>Two desks. <em>One standard.</em></h2>
-        <p>The drinks have to work at volume. The messages guests send have to get answered. Both are operations problems — and both get built so the house owns them when we leave.</p>
-        </div>
-        <div class="practices">
-        <a class="card practice" href="/services/">
-        <figure class="frame frame--portrait frame--placeholder">
-          <!-- PHOTO SLOT: replace /img/home/practice-beverage(-600).avif|.webp — 4:5, 1200×1500 + 600×750. Then delete "frame--placeholder". -->
-          <picture>
-            <source type="image/avif" srcset="/img/home/practice-beverage-600.avif 600w, /img/home/practice-beverage.avif 1200w" sizes="(min-width: 60rem) 36rem, 100vw" />
-            <source type="image/webp" srcset="/img/home/practice-beverage-600.webp 600w, /img/home/practice-beverage.webp 1200w" sizes="(min-width: 60rem) 36rem, 100vw" />
-            <img src="/img/home/practice-beverage.webp" alt="Placeholder: a finished bar built by Drinks By Neat" width="1200" height="1500" loading="lazy" decoding="async" />
-          </picture>
-        </figure>
-          <p class="card__kicker">Beverage</p>
-          <h3>Programs with a public record</h3>
-          <p>Opening menus, refreshes, prep labs, RTD lines, brand advocacy, retainers. Fixed scope, clear timelines, every spec handed over. <span class="text-link">Six engagements →</span></p>
-        </a>
-        <a class="card practice" href="/ai/">
-        <figure class="frame frame--portrait frame--placeholder">
-          <!-- PHOTO SLOT: replace /img/home/practice-ai(-600).avif|.webp — 4:5, 1200×1500 + 600×750. Then delete "frame--placeholder". -->
-          <picture>
-            <source type="image/avif" srcset="/img/home/practice-ai-600.avif 600w, /img/home/practice-ai.avif 1200w" sizes="(min-width: 60rem) 36rem, 100vw" />
-            <source type="image/webp" srcset="/img/home/practice-ai-600.webp 600w, /img/home/practice-ai.webp 1200w" sizes="(min-width: 60rem) 36rem, 100vw" />
-            <img src="/img/home/practice-ai.webp" alt="Placeholder: Neat AI staff copilot in use behind the bar" width="1200" height="1500" loading="lazy" decoding="async" />
-          </picture>
-        </figure>
-          <p class="card__kicker">Neat AI</p>
-          <h3>Guest and staff systems</h3>
-          <p>Guest communication, booking and inquiry, a staff knowledge copilot, hotel upsell, loyalty and feedback, analytics. Written in the house voice. <span class="text-link">The six modules →</span></p>
-        </a>
-        </div>
-      </div>
-    </section>
+    <section class="sx-story" id="story">
+      <div class="sx-wrap">
+        <header class="sx-story__head">
+          <p class="eyebrow">The practice</p>
+          <h2>Two desks. <em>One standard.</em></h2>
+          <p>The drinks have to work at volume. The messages guests send have to get answered. Both are operations problems — and both get built so the house owns them when we leave.</p>
+        </header>
 
-    <section class="section section--deep" id="work">
-      <div class="container">
-        <div class="section-head section-head--split">
-          <div>
-            <p class="eyebrow">Selected work</p>
-        <h2>The record is <em>public.</em></h2>
-          </div>
-          <p>These aren&rsquo;t claims — they&rsquo;re rankings and awards you can look up, earned in four cities on three continents.</p>
-        </div>
-        <div class="cases">
-        <article class="case">
-          <a class="case__media" href="/work/lost-and-found/" tabindex="-1" aria-hidden="true">
-            <figure class="frame">
+        <div class="sx-story__grid">
+          <aside class="sx-story__aside" aria-hidden="true">
+            <div class="sx-story__pin">
+            <svg class="sx-glass" viewBox="0 0 240 300" role="presentation" focusable="false">
+              <defs>
+                <clipPath id="glassClip"><path d="M34 40 L206 40 L194 276 Q193 284 185 284 L55 284 Q47 284 46 276 Z" /></clipPath>
+                <linearGradient id="spirit" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#f0c27f" /><stop offset=".25" stop-color="#d0893a" /><stop offset="1" stop-color="#5a2a0c" />
+                </linearGradient>
+              </defs>
+              <g clip-path="url(#glassClip)">
+                <g class="sx-glass__liquid">
+                  <rect x="20" y="40" width="200" height="250" fill="url(#spirit)" />
+                  <path class="sx-glass__wave" d="M0 40 Q30 33 60 40 T120 40 T180 40 T240 40 T300 40 V48 H0 Z" fill="#f7d9a8" opacity=".55" />
+                </g>
+                <rect class="sx-glass__ice" x="88" y="120" width="62" height="58" rx="8" transform="rotate(-12 119 149)" />
+              </g>
+              <path class="sx-glass__outline" d="M34 40 L206 40 L194 276 Q193 284 185 284 L55 284 Q47 284 46 276 Z M46 252 L194 252" />
+              <g class="sx-glass__ticks"><path d="M210 92 h10 M210 144 h10 M210 196 h10 M210 248 h10" /></g>
+            </svg>
+              <ol class="sx-story__index">
+                <li data-for="ch-1"><span>01</span>Brief</li>
+                <li data-for="ch-2"><span>02</span>Build</li>
+                <li data-for="ch-3"><span>03</span>Menu</li>
+                <li data-for="ch-4"><span>04</span>Service</li>
+                <li data-for="ch-5"><span>05</span>Result</li>
+              </ol>
+            </div>
+          </aside>
+          <div class="sx-story__rail" aria-hidden="true"><i></i></div>
+
+          <div class="sx-story__chapters">
+
+            <article class="sx-ch" id="ch-1">
+              <p class="sx-ch__no"><span>01</span> Brief</p>
+              <div class="sx-desks">
+          <a class="sx-desk rv" href="/services/">
+            <figure class="frame frame--placeholder ">
+              <!-- PHOTO SLOT: overwrite /img/home/practice-beverage(-600).avif|.webp — 4:5, 1200×1500 + 600×750, then delete "frame--placeholder". -->
               <picture>
-                <source type="image/webp" srcset="/assets/images/cs-lost-and-found-800.webp 800w, /assets/images/cs-lost-and-found.webp 920w" sizes="(min-width: 60rem) 42rem, 100vw" />
-                <img src="/assets/images/cs-lost-and-found.jpg" alt="Lost & Found Drinkery, Nicosia, CY" width="920" height="438" loading="lazy" decoding="async" />
+                <source type="image/avif" srcset="/img/home/practice-beverage-600.avif 600w, /img/home/practice-beverage.avif 1200w" sizes="(min-width: 60rem) 22rem, 90vw" />
+                <source type="image/webp" srcset="/img/home/practice-beverage-600.webp 600w, /img/home/practice-beverage.webp 1200w" sizes="(min-width: 60rem) 22rem, 90vw" />
+                <img src="/img/home/practice-beverage.webp" alt="Placeholder: a finished bar built by Drinks By Neat" width="1200" height="1500" loading="lazy" decoding="async" />
               </picture>
             </figure>
+            <p class="sx-desk__kicker">Beverage</p>
+            <h3>Programs with a public record</h3>
+            <p>Opening menus, refreshes, prep labs, RTD lines, brand advocacy, retainers. Fixed scope, clear timelines, every spec handed over. <span class="text-link">Six engagements →</span></p>
           </a>
-          <div class="case__body">
-            <p class="meta"><span class="case__index">01</span> &nbsp;·&nbsp; Nicosia, CY &nbsp;·&nbsp; 2014 — 2022</p>
-            <h3 class="case__title"><a href="/work/lost-and-found/">Lost &amp; Found <em>Drinkery</em></a></h3>
-            <p class="case__outcome">From a side-street twenty-seater to #25 in the world.</p>
-            <dl class="case__facts">
-              <!-- ANDREAS: optional "Brief" row — <div><dt>Brief</dt><dd>…</dd></div> -->
-              <div><dt>The build</dt><dd>Head bartender and founding-team member. Built the bar program that ranked #25 in the World&rsquo;s 50 Best Bars and earned two Tales of the Cocktail Top 10 nominations in the same year — the first Cypriot bar ever to make either list.</dd></div>
-              <!-- ANDREAS: optional "Menu" row — <div><dt>Menu</dt><dd>…</dd></div> -->
-              <div><dt>Result</dt><dd><strong>50 Best Bars 2018</strong> · <strong>Tales nominee ×2</strong></dd></div>
-            </dl>
-            <a class="arrow-link case__link" href="/work/lost-and-found/">Case study →</a>
-          </div>
-        </article>
-
-        <article class="case">
-          <a class="case__media" href="/work/here-nor-there/" tabindex="-1" aria-hidden="true">
-            <figure class="frame">
+          <a class="sx-desk rv" href="/ai/">
+            <figure class="frame frame--placeholder ">
+              <!-- PHOTO SLOT: overwrite /img/home/practice-ai(-600).avif|.webp — 4:5, 1200×1500 + 600×750, then delete "frame--placeholder". -->
               <picture>
-                <source type="image/webp" srcset="/assets/images/cs-hnt-ips-800.webp 800w, /assets/images/cs-hnt-ips.webp 920w" sizes="(min-width: 60rem) 42rem, 100vw" />
-                <img src="/assets/images/cs-hnt-ips.jpg" alt="Here Nor There / In Plain Sight, Austin, TX" width="920" height="438" loading="lazy" decoding="async" />
+                <source type="image/avif" srcset="/img/home/practice-ai-600.avif 600w, /img/home/practice-ai.avif 1200w" sizes="(min-width: 60rem) 22rem, 90vw" />
+                <source type="image/webp" srcset="/img/home/practice-ai-600.webp 600w, /img/home/practice-ai.webp 1200w" sizes="(min-width: 60rem) 22rem, 90vw" />
+                <img src="/img/home/practice-ai.webp" alt="Placeholder: Neat AI staff copilot in use behind the bar" width="1200" height="1500" loading="lazy" decoding="async" />
               </picture>
             </figure>
+            <p class="sx-desk__kicker">Neat AI</p>
+            <h3>Guest and staff systems</h3>
+            <p>Guest communication, booking and inquiry, a staff knowledge copilot, hotel upsell, loyalty and feedback, analytics. Written in the house voice. <span class="text-link">The six modules →</span></p>
           </a>
-          <div class="case__body">
-            <p class="meta"><span class="case__index">02</span> &nbsp;·&nbsp; Austin, TX &nbsp;·&nbsp; 2022 — 2023</p>
-            <h3 class="case__title"><a href="/work/here-nor-there/"><em>Here Nor There</em> / In Plain Sight</a></h3>
-            <p class="case__outcome">A national name within twelve months.</p>
-            <dl class="case__facts">
-              <!-- ANDREAS: optional "Brief" row — <div><dt>Brief</dt><dd>…</dd></div> -->
-              <div><dt>The build</dt><dd>Consulted for Austin&rsquo;s two-room powerhouse — the hidden-entry flagship and its aperitivo sister bar. Audited the menu for prep efficiency, fixed COGS, trained the team, and helped develop the new menu and its techniques.</dd></div>
-              <!-- ANDREAS: optional "Menu" row — <div><dt>Menu</dt><dd>…</dd></div> -->
-              <div><dt>Result</dt><dd><strong>Spirited Awards 2023 Regional Top 10</strong> · Best New U.S. Cocktail Bar</dd></div>
-            </dl>
-            <a class="arrow-link case__link" href="/work/here-nor-there/">Case study →</a>
-          </div>
-        </article>
+              </div>
+            </article>
 
-        <article class="case">
-          <a class="case__media" href="/work/vine-bar/" tabindex="-1" aria-hidden="true">
-            <figure class="frame">
+            <article class="sx-ch" id="ch-2">
+              <p class="sx-ch__no"><span>02</span> Build</p>
+              <header class="sx-ch__head">
+                <p class="eyebrow">Behind the bar</p>
+                <h2 id="studio-title">The room, the lab, <em>the shift.</em></h2>
+                <p>What a project looks like from the inside: the room that gets built, the prep lab that feeds it, and the team that runs it during service.</p>
+              </header>
+              <p class="eyebrow">What you get</p>
+              <h2>Three things, delivered <em>every time.</em></h2>
+              <figure class="sx-spec rv">
+                <div class="sx-spec__photo">
+                <figure class="frame frame--placeholder ">
+              <!-- PHOTO SLOT: overwrite /img/home/studio-prep-lab(-600).avif|.webp — 4:5, 1200×1500 + 600×750, then delete "frame--placeholder". -->
               <picture>
-                <source type="image/webp" srcset="/assets/images/cs-vine-800.webp 800w, /assets/images/cs-vine.webp 1200w" sizes="(min-width: 60rem) 42rem, 100vw" />
-                <img src="/assets/images/cs-vine.jpg" alt="Vine Bar, New York, US" width="1200" height="571" loading="lazy" decoding="async" />
+                <source type="image/avif" srcset="/img/home/studio-prep-lab-600.avif 600w, /img/home/studio-prep-lab.avif 1200w" sizes="(min-width: 60rem) 24rem, 60vw" />
+                <source type="image/webp" srcset="/img/home/studio-prep-lab-600.webp 600w, /img/home/studio-prep-lab.webp 1200w" sizes="(min-width: 60rem) 24rem, 60vw" />
+                <img src="/img/home/studio-prep-lab.webp" alt="Placeholder: the Drinks By Neat prep lab" width="1200" height="1500" loading="lazy" decoding="async" />
               </picture>
             </figure>
-          </a>
-          <div class="case__body">
-            <p class="meta"><span class="case__index">03</span> &nbsp;·&nbsp; New York, US &nbsp;·&nbsp; 2024 — 2025</p>
-            <h3 class="case__title"><a href="/work/vine-bar/"><em>Vine</em> Bar</a></h3>
-            <p class="case__outcome">An ambitious menu that survived a full room.</p>
-            <dl class="case__facts">
-              <!-- ANDREAS: optional "Brief" row — <div><dt>Brief</dt><dd>…</dd></div> -->
-              <div><dt>The build</dt><dd>Created the Explorers menu for a New York bar ready to push past the expected — concept to nightly service. Developed the drinks, wrote the specs, and trained the team so the ambition held up under volume.</dd></div>
-              <!-- ANDREAS: optional "Menu" row — <div><dt>Menu</dt><dd>…</dd></div> -->
-              <div><dt>Result</dt><dd><strong>Menu development &amp; training</strong> · The Explorers menu</dd></div>
-            </dl>
-            <a class="arrow-link case__link" href="/work/vine-bar/">Case study →</a>
-          </div>
-        </article>
+                <p class="sx-cap sx-mono">The prep lab</p>
+                </div>
+                <svg class="sx-spec__lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                  <path pathLength="1" d="M38 22 L58 22 L64 16" /><circle cx="38" cy="22" r=".9" />
+                  <path pathLength="1" d="M30 50 L58 50 L64 46" /><circle cx="30" cy="50" r=".9" />
+                  <path pathLength="1" d="M44 76 L58 76 L64 76" /><circle cx="44" cy="76" r=".9" />
+                </svg>
+                <ul class="sx-spec__notes sx-mono" aria-hidden="true">
+                  <li><b>01</b>Every recipe costed</li>
+                  <li><b>02</b>Pour-cost targets on every drink</li>
+                  <li><b>03</b>Batching, clarification, prep workflows</li>
+                </ul>
+              </figure>
+              <div class="sx-specrows">
+            <article class="sx-specrow rv">
+              <p class="sx-mono">Spec 01</p>
+              <h3>A menu people talk about</h3>
+              <p>Rooms this practice has built made the World&rsquo;s 50 Best list nine years running and became national names within a year of opening. Short menus, strong point of view, drinks the press can&rsquo;t ignore.</p>
+            </article>
+            <article class="sx-specrow rv">
+              <p class="sx-mono">Spec 02</p>
+              <h3>Margins that behave</h3>
+              <p>Every recipe costed. Pour-cost targets on every drink. Batching, clarification, and prep workflows treated as a margin strategy — consistency at volume is what pays for the technique.</p>
+            </article>
+            <article class="sx-specrow rv">
+              <p class="sx-mono">Spec 03</p>
+              <h3>A team that owns it</h3>
+              <p>Spec books, SOPs, and train-the-trainer built into every engagement. The program is finished when your team runs it without us — and you own every document we make.</p>
+            </article>
+              </div>
+            </article>
 
-        <article class="case">
-          <a class="case__media" href="/work/tocayo/" tabindex="-1" aria-hidden="true">
-            <figure class="frame">
+            <article class="sx-ch" id="ch-3">
+              <p class="sx-ch__no"><span>03</span> Menu</p>
+              <div class="sx-menu" id="services">
+                <p class="eyebrow">Beverage engagements</p>
+                <h2>Six engagements. <em>Fixed scope,</em> clear timelines.</h2>
+                <p>Every project is scoped and timelined before it starts. You&rsquo;ll know the full cost up front — no discovery-phase billing.</p>
+                <ol class="sx-menu__list">
+              <li class="rv"><a class="sx-dish" href="/services/#opening">
+                <span class="sx-dish__no">01</span>
+                <h3>Opening Beverage Program</h3>
+                <span class="sx-dish__dots" aria-hidden="true"></span>
+                <span class="sx-dish__dur">12–16 wks</span>
+                <p>Concept through 90 days post-opening, for new hotel bars and ground-up openings. Menu, prep lab, suppliers, training, opening-week support.</p>
+              </a></li>
+              <li class="rv"><a class="sx-dish" href="/services/#refresh">
+                <span class="sx-dish__no">02</span>
+                <h3>Program Refresh</h3>
+                <span class="sx-dish__dots" aria-hidden="true"></span>
+                <span class="sx-dish__dur">6–10 wks</span>
+                <p>For venues where the drinks have gone stale or the numbers have drifted. Audit, new menu, costing pass, team retraining.</p>
+              </a></li>
+              <li class="rv"><a class="sx-dish" href="/services/#prep-lab">
+                <span class="sx-dish__no">03</span>
+                <h3>Prep-Lab Design &amp; Build</h3>
+                <span class="sx-dish__dots" aria-hidden="true"></span>
+                <span class="sx-dish__dur">8–14 wks</span>
+                <p>For groups and hotels ready to centralize prep. Equipment specs, architect-ready layouts, HACCP protocols, team training.</p>
+              </a></li>
+              <li class="rv"><a class="sx-dish" href="/services/#white-label">
+                <span class="sx-dish__no">04</span>
+                <h3>White-Label &amp; RTD Development</h3>
+                <span class="sx-dish__dots" aria-hidden="true"></span>
+                <span class="sx-dish__dur">14–24 wks</span>
+                <p>Bottled-cocktail lines from recipe to first production run — shelf stability, sourcing, co-packer introductions.</p>
+              </a></li>
+              <li class="rv"><a class="sx-dish" href="/services/#brand-advocacy">
+                <span class="sx-dish__no">05</span>
+                <h3>Brand Advocacy &amp; Education</h3>
+                <span class="sx-dish__dots" aria-hidden="true"></span>
+                <span class="sx-dish__dur">Per campaign</span>
+                <p>For drinks brands: trade education courses, bartender training, signature brand cocktails, and activations.</p>
+              </a></li>
+              <li class="rv"><a class="sx-dish" href="/services/#advisory">
+                <span class="sx-dish__no">06</span>
+                <h3>Advisory Retainer</h3>
+                <span class="sx-dish__dots" aria-hidden="true"></span>
+                <span class="sx-dish__dur">Monthly</span>
+                <p>Senior eyes on your program, monthly — for internal beverage teams that are competent but want a sparring partner.</p>
+              </a></li>
+                </ol>
+                <p class="sx-menu__foot"><a class="text-link" href="/services/">Full scope of every engagement →</a></p>
+              </div>
+              <p class="sx-ch__aside">Hiring for the whole drinks list in the city starts with a <a class="text-link" href="/beverage-consultant/">beverage consultant NYC</a>. Bar operations in the five boroughs are on <a class="text-link" href="/bar-consultant-nyc/">bar consultants in New York City</a>. Rooms elsewhere in the country start with <a class="text-link" href="/bar-consultant/">bar consultants USA</a>.</p>
+            </article>
+
+            <article class="sx-ch" id="ch-4">
+              <p class="sx-ch__no"><span>04</span> Service</p>
+              <div id="neat-ai">
+                <p class="eyebrow">Neat AI</p>
+                <h2>The inbox, the desk, the <em>floor.</em></h2>
+                <p>Six modules for hotels and restaurants that already have a point of view — and need systems that speak it when the GM isn&rsquo;t in the thread.</p>
+              </div>
+              <div class="sx-service">
+                <div class="sx-service__photo rv">
+                <figure class="frame frame--placeholder ">
+              <!-- PHOTO SLOT: overwrite /img/home/studio-service(-600).avif|.webp — 4:5, 1200×1500 + 600×750, then delete "frame--placeholder". -->
               <picture>
-                <source type="image/webp" srcset="/assets/images/cs-tocayo-800.webp 800w, /assets/images/cs-tocayo.webp 1200w" sizes="(min-width: 60rem) 42rem, 100vw" />
-                <img src="/assets/images/cs-tocayo.jpg" alt="Tocayo, Nicosia, CY" width="1200" height="570" loading="lazy" decoding="async" />
+                <source type="image/avif" srcset="/img/home/studio-service-600.avif 600w, /img/home/studio-service.avif 1200w" sizes="(min-width: 60rem) 20rem, 80vw" />
+                <source type="image/webp" srcset="/img/home/studio-service-600.webp 600w, /img/home/studio-service.webp 1200w" sizes="(min-width: 60rem) 20rem, 80vw" />
+                <img src="/img/home/studio-service.webp" alt="Placeholder: the team during service" width="1200" height="1500" loading="lazy" decoding="async" />
               </picture>
             </figure>
-          </a>
-          <div class="case__body">
-            <p class="meta"><span class="case__index">04</span> &nbsp;·&nbsp; Nicosia, CY &nbsp;·&nbsp; 2020 — 2022</p>
-            <h3 class="case__title"><a href="/work/tocayo/"><em>Tocayo</em></a></h3>
-            <p class="case__outcome">Best New Restaurant, with the bar to match.</p>
-            <dl class="case__facts">
-              <!-- ANDREAS: optional "Brief" row — <div><dt>Brief</dt><dd>…</dd></div> -->
-              <div><dt>The build</dt><dd>Bar program and cocktail menu from concept through opening at one of Nicosia&rsquo;s most ambitious dining rooms. Short, opinionated, paired to the food — not to a trend.</dd></div>
-              <!-- ANDREAS: optional "Menu" row — <div><dt>Menu</dt><dd>…</dd></div> -->
-              <div><dt>Result</dt><dd><strong>Best New Restaurant Cyprus</strong> · 2021</dd></div>
-            </dl>
-            <a class="arrow-link case__link" href="/work/tocayo/">Case study →</a>
-          </div>
-        </article>
+                <p class="sx-cap sx-mono">During service</p>
+                </div>
+                <div class="sx-tickets">
+            <article class="sx-ticket" style="--r:-1.6deg">
+              <p class="sx-ticket__no" aria-hidden="true">#01</p>
+              <h3>Guest Communication</h3>
+              <p>Answers in the house voice: hours, menus, amenities, dietary notes. Escalates what a bot shouldn&rsquo;t touch.</p>
+            </article>
+            <article class="sx-ticket" style="--r:1.1deg">
+              <p class="sx-ticket__no" aria-hidden="true">#02</p>
+              <h3>Booking &amp; Inquiry</h3>
+              <p>Captures inquiries, routes reservations, follows up on holds. The inbox stops being a graveyard.</p>
+            </article>
+            <article class="sx-ticket" style="--r:-0.7deg">
+              <p class="sx-ticket__no" aria-hidden="true">#03</p>
+              <h3>Staff Knowledge Copilot</h3>
+              <p>Specs, SOPs, allergen notes, and house standards at the bartender&rsquo;s shoulder.</p>
+            </article>
+            <article class="sx-ticket" style="--r:1.8deg">
+              <p class="sx-ticket__no" aria-hidden="true">#04</p>
+              <h3>Hotel Upsell</h3>
+              <p>F&amp;B and experience offers at the right moment in the stay — written like a concierge, not a banner.</p>
+            </article>
+            <article class="sx-ticket" style="--r:-1.2deg">
+              <p class="sx-ticket__no" aria-hidden="true">#05</p>
+              <h3>Loyalty &amp; Feedback</h3>
+              <p>Post-stay and post-serve loops that catch the complaint before it becomes a review.</p>
+            </article>
+            <article class="sx-ticket" style="--r:0.6deg">
+              <p class="sx-ticket__no" aria-hidden="true">#06</p>
+              <h3>Analytics</h3>
+              <p>What guests asked, what staff needed, where service leaks. Reporting a GM can read in five minutes.</p>
+            </article>
+                </div>
+              </div>
+              <p class="sx-ch__aside"><a class="text-link" href="/ai/">How Neat AI is scoped →</a></p>
+            </article>
 
-        <article class="case">
-          <a class="case__media" href="/work/casa-de-cuba/" tabindex="-1" aria-hidden="true">
-            <figure class="frame">
+            <article class="sx-ch" id="ch-5">
+              <p class="sx-ch__no"><span>05</span> Result</p>
+              <div class="proof sx-proof" aria-label="Track record">
+            <div class="proof__item rv">
+              <strong>#25 in the world</strong>
+              <span>World&rsquo;s 50 Best Bars, 2018 — a program built and run from behind the bar</span>
+            </div>
+            <div class="proof__item rv">
+              <strong>9 straight years</strong>
+              <span>on the World&rsquo;s 50 Best lists, 2015&ndash;2023 — the only Cypriot bar ever listed</span>
+            </div>
+            <div class="proof__item rv">
+              <strong>2&times; Tales Top 10</strong>
+              <span>Spirited Awards nominations in a single year — Cocktail Bar &amp; Bar Team, 2018</span>
+            </div>
+            <div class="proof__item rv">
+              <strong>3 continents</strong>
+              <span>programs delivered in New York, Austin, Nicosia, and Abu Dhabi</span>
+            </div>
+              </div>
+              <div class="sx-diptych">
+                <figure class="frame sx-diptych__a rv">
+                  <picture>
+        <source type="image/webp" srcset="/assets/images/hero-stir-800.webp 800w, /assets/images/hero-stir-1200.webp 1200w, /assets/images/hero-stir.webp 1600w" sizes="(min-width: 60rem) 24rem, 90vw" />
+        <img src="/assets/images/hero-stir.jpg" alt="Bartender stirring a cocktail in a crystal mixing glass" width="1600" height="995" loading="lazy" decoding="async" />
+      </picture>
+                </figure>
+                <div class="sx-diptych__b rv">
+                <figure class="frame frame--placeholder ">
+              <!-- PHOTO SLOT: overwrite /img/home/studio-drink(-600).avif|.webp — 4:5, 1200×1500 + 600×750, then delete "frame--placeholder". -->
               <picture>
-                <source type="image/webp" srcset="/assets/images/cs-casa-800.webp 800w, /assets/images/cs-casa.webp 1200w" sizes="(min-width: 60rem) 42rem, 100vw" />
-                <img src="/assets/images/cs-casa.jpg" alt="Casa de Cuba, Abu Dhabi, AE" width="1200" height="746" loading="lazy" decoding="async" />
+                <source type="image/avif" srcset="/img/home/studio-drink-600.avif 600w, /img/home/studio-drink.avif 1200w" sizes="(min-width: 60rem) 18rem, 60vw" />
+                <source type="image/webp" srcset="/img/home/studio-drink-600.webp 600w, /img/home/studio-drink.webp 1200w" sizes="(min-width: 60rem) 18rem, 60vw" />
+                <img src="/img/home/studio-drink.webp" alt="Placeholder: a signature drink, close-up" width="1200" height="1500" loading="lazy" decoding="async" />
               </picture>
             </figure>
-          </a>
-          <div class="case__body">
-            <p class="meta"><span class="case__index">05</span> &nbsp;·&nbsp; Abu Dhabi, AE &nbsp;·&nbsp; 2019</p>
-            <h3 class="case__title"><a href="/work/casa-de-cuba/"><em>Casa</em> de Cuba</a></h3>
-            <p class="case__outcome">A rum program built for volume, in a market that doesn&rsquo;t default to it.</p>
-            <dl class="case__facts">
-              <!-- ANDREAS: optional "Brief" row — <div><dt>Brief</dt><dd>…</dd></div> -->
-              <div><dt>The build</dt><dd>Cocktail and rum program for an Abu Dhabi venue trading on a deep Caribbean catalog. A list that reads as a single editorial — climate-aware and designed for service volume.</dd></div>
-              <!-- ANDREAS: optional "Menu" row — <div><dt>Menu</dt><dd>…</dd></div> -->
-              <div><dt>Result</dt><dd><strong>Hotel &amp; restaurant consulting</strong> · UAE</dd></div>
-            </dl>
-            <a class="arrow-link case__link" href="/work/casa-de-cuba/">Case study →</a>
+                <p class="sx-cap sx-mono">The finished drink</p>
+                </div>
+              </div>
+            </article>
+
           </div>
-        </article>
-        </div>
-        <div class="section-foot"><a class="text-link" href="/work/">Read the full case studies →</a></div>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="studio-title">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Behind the bar</p>
-          <h2 id="studio-title">The room, the lab, <em>the shift.</em></h2>
-          <p>What a project looks like from the inside: the room that gets built, the prep lab that feeds it, and the team that runs it during service.</p>
-        </div>
-        <div class="studio">
-        <div>
-        <figure class="frame frame--portrait frame--placeholder">
-          <!-- PHOTO SLOT: replace /img/home/studio-prep-lab(-600).avif|.webp — 4:5, 1200×1500 + 600×750. Then delete "frame--placeholder". -->
-          <picture>
-            <source type="image/avif" srcset="/img/home/studio-prep-lab-600.avif 600w, /img/home/studio-prep-lab.avif 1200w" sizes="(min-width: 60rem) 36rem, 100vw" />
-            <source type="image/webp" srcset="/img/home/studio-prep-lab-600.webp 600w, /img/home/studio-prep-lab.webp 1200w" sizes="(min-width: 60rem) 36rem, 100vw" />
-            <img src="/img/home/studio-prep-lab.webp" alt="Placeholder: the Drinks By Neat prep lab" width="1200" height="1500" loading="lazy" decoding="async" />
-          </picture>
-        </figure>
-          <p class="frame-caption">The prep lab</p>
-        </div>
-        <div>
-        <figure class="frame frame--portrait frame--placeholder">
-          <!-- PHOTO SLOT: replace /img/home/studio-service(-600).avif|.webp — 4:5, 1200×1500 + 600×750. Then delete "frame--placeholder". -->
-          <picture>
-            <source type="image/avif" srcset="/img/home/studio-service-600.avif 600w, /img/home/studio-service.avif 1200w" sizes="(min-width: 60rem) 36rem, 100vw" />
-            <source type="image/webp" srcset="/img/home/studio-service-600.webp 600w, /img/home/studio-service.webp 1200w" sizes="(min-width: 60rem) 36rem, 100vw" />
-            <img src="/img/home/studio-service.webp" alt="Placeholder: the team during service" width="1200" height="1500" loading="lazy" decoding="async" />
-          </picture>
-        </figure>
-          <p class="frame-caption">During service</p>
-        </div>
-        <div>
-        <figure class="frame frame--portrait frame--placeholder">
-          <!-- PHOTO SLOT: replace /img/home/studio-drink(-600).avif|.webp — 4:5, 1200×1500 + 600×750. Then delete "frame--placeholder". -->
-          <picture>
-            <source type="image/avif" srcset="/img/home/studio-drink-600.avif 600w, /img/home/studio-drink.avif 1200w" sizes="(min-width: 60rem) 36rem, 100vw" />
-            <source type="image/webp" srcset="/img/home/studio-drink-600.webp 600w, /img/home/studio-drink.webp 1200w" sizes="(min-width: 60rem) 36rem, 100vw" />
-            <img src="/img/home/studio-drink.webp" alt="Placeholder: a signature drink, close-up" width="1200" height="1500" loading="lazy" decoding="async" />
-          </picture>
-        </figure>
-          <p class="frame-caption">The finished drink</p>
-        </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--raised">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">What you get</p>
-          <h2>Three things, delivered <em>every time.</em></h2>
-        </div>
-        <div class="outcomes">
-          <article class="outcome">
-            <h3>A menu people talk about</h3>
-            <p>Rooms this practice has built made the World&rsquo;s 50 Best list nine years running and became national names within a year of opening. Short menus, strong point of view, drinks the press can&rsquo;t ignore.</p>
-          </article>
-          <article class="outcome">
-            <h3>Margins that behave</h3>
-            <p>Every recipe costed. Pour-cost targets on every drink. Batching, clarification, and prep workflows treated as a margin strategy — consistency at volume is what pays for the technique.</p>
-          </article>
-          <article class="outcome">
-            <h3>A team that owns it</h3>
-            <p>Spec books, SOPs, and train-the-trainer built into every engagement. The program is finished when your team runs it without us — and you own every document we make.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="services">
-      <div class="container">
-        <div class="section-head section-head--split">
-          <div>
-            <p class="eyebrow">Beverage engagements</p>
-          <h2>Six engagements. <em>Fixed scope,</em> clear timelines.</h2>
-          </div>
-          <p>Every project is scoped and timelined before it starts. You&rsquo;ll know the full cost up front — no discovery-phase billing.</p>
-        </div>
-        <div class="service-list">
-          <a href="/services/#opening" class="service-row">
-            <span class="service-row__no">01</span>
-            <h3>Opening Beverage Program</h3>
-            <p>Concept through 90 days post-opening, for new hotel bars and ground-up openings. Menu, prep lab, suppliers, training, opening-week support.</p>
-            <span class="service-row__duration">12–16 wks</span>
-          </a>
-          <a href="/services/#refresh" class="service-row">
-            <span class="service-row__no">02</span>
-            <h3>Program Refresh</h3>
-            <p>For venues where the drinks have gone stale or the numbers have drifted. Audit, new menu, costing pass, team retraining.</p>
-            <span class="service-row__duration">6–10 wks</span>
-          </a>
-          <a href="/services/#prep-lab" class="service-row">
-            <span class="service-row__no">03</span>
-            <h3>Prep-Lab Design &amp; Build</h3>
-            <p>For groups and hotels ready to centralize prep. Equipment specs, architect-ready layouts, HACCP protocols, team training.</p>
-            <span class="service-row__duration">8–14 wks</span>
-          </a>
-          <a href="/services/#white-label" class="service-row">
-            <span class="service-row__no">04</span>
-            <h3>White-Label &amp; RTD Development</h3>
-            <p>Bottled-cocktail lines from recipe to first production run — shelf stability, sourcing, co-packer introductions.</p>
-            <span class="service-row__duration">14–24 wks</span>
-          </a>
-          <a href="/services/#brand-advocacy" class="service-row">
-            <span class="service-row__no">05</span>
-            <h3>Brand Advocacy &amp; Education</h3>
-            <p>For drinks brands: trade education courses, bartender training, signature brand cocktails, and activations.</p>
-            <span class="service-row__duration">Per campaign</span>
-          </a>
-          <a href="/services/#advisory" class="service-row">
-            <span class="service-row__no">06</span>
-            <h3>Advisory Retainer</h3>
-            <p>Senior eyes on your program, monthly — for internal beverage teams that are competent but want a sparring partner.</p>
-            <span class="service-row__duration">Monthly</span>
-          </a>
-        </div>
-        <div class="section-foot">
-          <p><a class="text-link" href="/services/">Full scope of every engagement →</a></p>
-        </div>
-        <p style="margin-top: var(--space-5); color: var(--bone-400);">Hiring for the whole drinks list in the city starts with a <a class="text-link" href="/beverage-consultant/">beverage consultant NYC</a>. Bar operations in the five boroughs are on <a class="text-link" href="/bar-consultant-nyc/">bar consultants in New York City</a>. Rooms elsewhere in the country start with <a class="text-link" href="/bar-consultant/">bar consultants USA</a>.</p>
-      </div>
-    </section>
-
-    <section class="section section--deep" id="neat-ai">
-      <div class="container ai-split">
-        <div class="ai-split__media">
-          <div class="section-head" style="margin-bottom: var(--space-6);">
-            <p class="eyebrow">Neat AI</p>
-        <h2>The inbox, the desk, the <em>floor.</em></h2>
-        <p>Six modules for hotels and restaurants that already have a point of view — and need systems that speak it when the GM isn&rsquo;t in the thread.</p>
-          </div>
-          <p><a class="text-link" href="/ai/">How Neat AI is scoped →</a></p>
-        </div>
-        <div class="ai-grid">
-          <article class="ai-mod">
-          <h3>Guest Communication</h3>
-          <p>Answers in the house voice: hours, menus, amenities, dietary notes. Escalates what a bot shouldn&rsquo;t touch.</p>
-        </article>
-          <article class="ai-mod">
-          <h3>Booking &amp; Inquiry</h3>
-          <p>Captures inquiries, routes reservations, follows up on holds. The inbox stops being a graveyard.</p>
-        </article>
-          <article class="ai-mod">
-          <h3>Staff Knowledge Copilot</h3>
-          <p>Specs, SOPs, allergen notes, and house standards at the bartender&rsquo;s shoulder.</p>
-        </article>
-          <article class="ai-mod">
-          <h3>Hotel Upsell</h3>
-          <p>F&amp;B and experience offers at the right moment in the stay — written like a concierge, not a banner.</p>
-        </article>
-          <article class="ai-mod">
-          <h3>Loyalty &amp; Feedback</h3>
-          <p>Post-stay and post-serve loops that catch the complaint before it becomes a review.</p>
-        </article>
-          <article class="ai-mod">
-          <h3>Analytics</h3>
-          <p>What guests asked, what staff needed, where service leaks. Reporting a GM can read in five minutes.</p>
-        </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--oxblood">
-      <div class="container quote-band">
+    <section class="sx-quote">
+      <div class="sx-wrap quote-band">
         <blockquote>Making a good drink is <em>expected.</em> The job is everything else.</blockquote>
         <cite>Andreas Sanidiotis</cite>
       </div>
     </section>
 
-    <section class="section" id="notes">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Notes</p>
-        <h2>Operators, and the <em>technique</em> they hire.</h2>
-        <p>Buyer&rsquo;s guides on cost, openings, and margins, next to methods precise enough to replicate. Written from the floor, not the deck.</p>
+    <section class="sx-flight" id="work" aria-labelledby="flight-title">
+      <div class="sx-wrap sx-flight__head">
+        <div>
+          <p class="eyebrow">Selected work</p>
+          <h2 id="flight-title">The record is <em>public.</em></h2>
         </div>
-        <div class="grid grid--3">
-        <a class="note-card" href="/blog/variance-report/">
+        <div>
+          <p>These aren&rsquo;t claims — they&rsquo;re rankings and awards you can look up, earned in four cities on three continents.</p>
+          <div class="sx-flight__ctrl">
+            <p class="sx-mono" aria-hidden="true">Drag or scroll →</p>
+            <button class="sx-flight__btn" type="button" data-dir="-1" aria-label="Previous case study" aria-controls="flight">←</button>
+            <button class="sx-flight__btn" type="button" data-dir="1" aria-label="Next case study" aria-controls="flight">→</button>
+          </div>
+        </div>
+      </div>
+      <ol class="sx-flight__track" id="flight" tabindex="0" aria-label="Selected work — case studies">
+          <li class="sx-flight__item">
+            <article class="sx-pour">
+              <a class="sx-pour__media" href="/work/lost-and-found/" tabindex="-1" aria-hidden="true">
+                <figure class="frame">
+                  <picture>
+                    <source type="image/webp" srcset="/assets/images/cs-lost-and-found-800.webp 800w, /assets/images/cs-lost-and-found.webp 920w" sizes="(min-width: 60rem) 36rem, 85vw" />
+                    <img src="/assets/images/cs-lost-and-found.jpg" alt="Lost & Found Drinkery, Nicosia, CY" width="920" height="438" loading="lazy" decoding="async" style="view-transition-name: cs-lost" />
+                  </picture>
+                </figure>
+              </a>
+              <p class="sx-mono sx-pour__meta"><span>No. 01</span><span>Nicosia, CY</span><span>2014 — 2022</span></p>
+              <h3 class="sx-pour__title"><a href="/work/lost-and-found/">Lost &amp; Found <em>Drinkery</em></a></h3>
+              <p class="sx-pour__outcome">From a side-street twenty-seater to #25 in the world.</p>
+              <p class="sx-mono sx-pour__label">The build</p>
+              <p class="sx-pour__body">Head bartender and founding-team member. Built the bar program that ranked #25 in the World&rsquo;s 50 Best Bars and earned two Tales of the Cocktail Top 10 nominations in the same year — the first Cypriot bar ever to make either list.</p>
+              <p class="sx-mono sx-pour__label">Result</p>
+              <p class="sx-pour__tags"><strong>50 Best Bars 2018</strong> · <strong>Tales nominee ×2</strong></p>
+              <a class="sx-arrow" href="/work/lost-and-found/">Case study →</a>
+            </article>
+          </li>
+          <li class="sx-flight__item">
+            <article class="sx-pour">
+              <a class="sx-pour__media" href="/work/here-nor-there/" tabindex="-1" aria-hidden="true">
+                <figure class="frame">
+                  <picture>
+                    <source type="image/webp" srcset="/assets/images/cs-hnt-ips-800.webp 800w, /assets/images/cs-hnt-ips.webp 920w" sizes="(min-width: 60rem) 36rem, 85vw" />
+                    <img src="/assets/images/cs-hnt-ips.jpg" alt="Here Nor There / In Plain Sight, Austin, TX" width="920" height="438" loading="lazy" decoding="async" style="view-transition-name: cs-hnt" />
+                  </picture>
+                </figure>
+              </a>
+              <p class="sx-mono sx-pour__meta"><span>No. 02</span><span>Austin, TX</span><span>2022 — 2023</span></p>
+              <h3 class="sx-pour__title"><a href="/work/here-nor-there/"><em>Here Nor There</em> / In Plain Sight</a></h3>
+              <p class="sx-pour__outcome">A national name within twelve months.</p>
+              <p class="sx-mono sx-pour__label">The build</p>
+              <p class="sx-pour__body">Consulted for Austin&rsquo;s two-room powerhouse — the hidden-entry flagship and its aperitivo sister bar. Audited the menu for prep efficiency, fixed COGS, trained the team, and helped develop the new menu and its techniques.</p>
+              <p class="sx-mono sx-pour__label">Result</p>
+              <p class="sx-pour__tags"><strong>Spirited Awards 2023 Regional Top 10</strong> · Best New U.S. Cocktail Bar</p>
+              <a class="sx-arrow" href="/work/here-nor-there/">Case study →</a>
+            </article>
+          </li>
+          <li class="sx-flight__item">
+            <article class="sx-pour">
+              <a class="sx-pour__media" href="/work/vine-bar/" tabindex="-1" aria-hidden="true">
+                <figure class="frame">
+                  <picture>
+                    <source type="image/webp" srcset="/assets/images/cs-vine-800.webp 800w, /assets/images/cs-vine.webp 1200w" sizes="(min-width: 60rem) 36rem, 85vw" />
+                    <img src="/assets/images/cs-vine.jpg" alt="Vine Bar, New York, US" width="1200" height="571" loading="lazy" decoding="async" style="view-transition-name: cs-vine" />
+                  </picture>
+                </figure>
+              </a>
+              <p class="sx-mono sx-pour__meta"><span>No. 03</span><span>New York, US</span><span>2024 — 2025</span></p>
+              <h3 class="sx-pour__title"><a href="/work/vine-bar/"><em>Vine</em> Bar</a></h3>
+              <p class="sx-pour__outcome">An ambitious menu that survived a full room.</p>
+              <p class="sx-mono sx-pour__label">The build</p>
+              <p class="sx-pour__body">Created the Explorers menu for a New York bar ready to push past the expected — concept to nightly service. Developed the drinks, wrote the specs, and trained the team so the ambition held up under volume.</p>
+              <p class="sx-mono sx-pour__label">Result</p>
+              <p class="sx-pour__tags"><strong>Menu development &amp; training</strong> · The Explorers menu</p>
+              <a class="sx-arrow" href="/work/vine-bar/">Case study →</a>
+            </article>
+          </li>
+          <li class="sx-flight__item">
+            <article class="sx-pour">
+              <a class="sx-pour__media" href="/work/tocayo/" tabindex="-1" aria-hidden="true">
+                <figure class="frame">
+                  <picture>
+                    <source type="image/webp" srcset="/assets/images/cs-tocayo-800.webp 800w, /assets/images/cs-tocayo.webp 1200w" sizes="(min-width: 60rem) 36rem, 85vw" />
+                    <img src="/assets/images/cs-tocayo.jpg" alt="Tocayo, Nicosia, CY" width="1200" height="570" loading="lazy" decoding="async" style="view-transition-name: cs-tocayo" />
+                  </picture>
+                </figure>
+              </a>
+              <p class="sx-mono sx-pour__meta"><span>No. 04</span><span>Nicosia, CY</span><span>2020 — 2022</span></p>
+              <h3 class="sx-pour__title"><a href="/work/tocayo/"><em>Tocayo</em></a></h3>
+              <p class="sx-pour__outcome">Best New Restaurant, with the bar to match.</p>
+              <p class="sx-mono sx-pour__label">The build</p>
+              <p class="sx-pour__body">Bar program and cocktail menu from concept through opening at one of Nicosia&rsquo;s most ambitious dining rooms. Short, opinionated, paired to the food — not to a trend.</p>
+              <p class="sx-mono sx-pour__label">Result</p>
+              <p class="sx-pour__tags"><strong>Best New Restaurant Cyprus</strong> · 2021</p>
+              <a class="sx-arrow" href="/work/tocayo/">Case study →</a>
+            </article>
+          </li>
+          <li class="sx-flight__item">
+            <article class="sx-pour">
+              <a class="sx-pour__media" href="/work/casa-de-cuba/" tabindex="-1" aria-hidden="true">
+                <figure class="frame">
+                  <picture>
+                    <source type="image/webp" srcset="/assets/images/cs-casa-800.webp 800w, /assets/images/cs-casa.webp 1200w" sizes="(min-width: 60rem) 36rem, 85vw" />
+                    <img src="/assets/images/cs-casa.jpg" alt="Casa de Cuba, Abu Dhabi, AE" width="1200" height="746" loading="lazy" decoding="async" style="view-transition-name: cs-casa" />
+                  </picture>
+                </figure>
+              </a>
+              <p class="sx-mono sx-pour__meta"><span>No. 05</span><span>Abu Dhabi, AE</span><span>2019</span></p>
+              <h3 class="sx-pour__title"><a href="/work/casa-de-cuba/"><em>Casa</em> de Cuba</a></h3>
+              <p class="sx-pour__outcome">A rum program built for volume, in a market that doesn&rsquo;t default to it.</p>
+              <p class="sx-mono sx-pour__label">The build</p>
+              <p class="sx-pour__body">Cocktail and rum program for an Abu Dhabi venue trading on a deep Caribbean catalog. A list that reads as a single editorial — climate-aware and designed for service volume.</p>
+              <p class="sx-mono sx-pour__label">Result</p>
+              <p class="sx-pour__tags"><strong>Hotel &amp; restaurant consulting</strong> · UAE</p>
+              <a class="sx-arrow" href="/work/casa-de-cuba/">Case study →</a>
+            </article>
+          </li>
+      </ol>
+      <div class="sx-wrap"><p class="sx-flight__foot"><a class="text-link" href="/work/">Read the full case studies →</a></p></div>
+    </section>
+
+    <section class="sx-notes" id="notes">
+      <div class="sx-wrap">
+        <div class="sx-notes__head">
+          <p class="eyebrow">Notes</p>
+          <h2>Operators, and the <em>technique</em> they hire.</h2>
+          <p>Buyer&rsquo;s guides on cost, openings, and margins, next to methods precise enough to replicate. Written from the floor, not the deck.</p>
+        </div>
+        <div class="sx-notes__list">
+          <a class="note-card sx-note rv" href="/blog/variance-report/">
           <div class="note-card__body">
             <p class="note-card__date">Operators · Aug 2026</p>
             <h3>The Variance Report</h3>
             <p>Pour cost only sees what was rung up. Variance counts what actually left the shelves.</p>
           </div>
         </a>
-        <a class="note-card" href="/blog/opening-a-hotel-bar/">
+          <a class="note-card sx-note rv" href="/blog/opening-a-hotel-bar/">
           <div class="note-card__body">
             <p class="note-card__date">Operators · Jul 2026</p>
             <h3>Opening a Hotel Bar: Timeline, License &amp; OS&amp;E</h3>
             <p>Sixteen weeks, a NYC liquor-license overview, the OS&amp;E list, and an F&amp;B director RACI.</p>
           </div>
         </a>
-        <a class="note-card" href="/blog/japanese-hard-shake/">
+          <a class="note-card sx-note rv" href="/blog/japanese-hard-shake/">
           <div class="note-card__body">
             <p class="note-card__date">Technique · Oct 2023</p>
             <h3>The Art of the Japanese Hard Shake</h3>
@@ -621,13 +675,13 @@
           </div>
         </a>
         </div>
-        <div class="section-foot"><a class="text-link" href="/notes/">All notes — Operators and Technique →</a></div>
+        <p class="sx-notes__foot"><a class="text-link" href="/notes/">All notes — Operators and Technique →</a></p>
       </div>
     </section>
 
-    <section class="section section--raised" id="faq">
-      <div class="container faq-layout">
-        <div class="section-head">
+    <section class="sx-faq" id="faq">
+      <div class="sx-wrap sx-faq__grid">
+        <div class="sx-faq__head">
           <p class="eyebrow">FAQ</p>
           <h2>Questions, <em>answered.</em></h2>
         </div>
@@ -668,7 +722,7 @@
       </div>
     </section>
 
-    <section class="section section--oxblood">
+    <section class="sx-cta">
       <div class="container cta-band">
         <p class="eyebrow">Next step</p>
         <h2>Opening, refreshing, or wiring the guest side in the next twelve months?</h2>
@@ -742,5 +796,6 @@
     });
   </script>
 
+  <script defer src="/js/spectacle.js?v=20261223b"></script>
 </body>
 </html>
