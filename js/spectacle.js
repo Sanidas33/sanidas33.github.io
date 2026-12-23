@@ -121,7 +121,7 @@
   var canvas = d.getElementById('pour');
   var conn = navigator.connection || {};
   if (canvas && !reduce && !conn.saveData && !(navigator.deviceMemory && navigator.deviceMemory <= 2)) {
-    var go = function () { import('/js/liquid.js?v=20261223b').then(function (m) { m.start(canvas); }).catch(function () {}); };
+    var go = function () { import('/js/liquid.js?v=20261223d').then(function (m) { m.start(canvas); }).catch(function () {}); };
     var idle = function () { (w.requestIdleCallback || function (f) { setTimeout(f, 200); })(go, { timeout: 2500 }); };
     if (d.readyState === 'complete') idle(); else w.addEventListener('load', idle, { once: true });
   }
