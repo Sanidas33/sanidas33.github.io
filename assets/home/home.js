@@ -15,7 +15,7 @@
       filters.forEach(function (other) { other.classList.remove("is-on"); });
       btn.classList.add("is-on");
       var key = btn.getAttribute("data-k");
-      document.querySelectorAll(".plate, .index-row[data-f], .sheet[data-f]").forEach(function (item) {
+      document.querySelectorAll(".plate, .index-row[data-f], .sheet[data-f], .text-index__row[data-f]").forEach(function (item) {
         var tags = item.getAttribute("data-f") || "";
         item.classList.toggle("is-hidden", key !== "all" && tags.indexOf(key) === -1);
       });
