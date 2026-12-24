@@ -6,12 +6,12 @@ export const REACH = 0.9;       // (3 ft) everything sits inside this radius onc
 export const STAND = [A, 1.02]; // where the bartender stands
 
 export const FOUND = {
-  tins:    [-0.45, 0.8, 0.55],
+  tins:    [-0.45, 0.777, 0.55],
   juice:   [1.0, 0.92, 2.02],
   syrup:   [0.5, 0.92, 2.02],
   liqueur: [-0.3, 0.92, 2.02],
-  gin:     [-1.42, 0.52, 0.86],
-  batch:   [-1.42, 0.52, 0.86],
+  gin:     [-1.42, 0.508, 0.865],
+  batch:   [-1.42, 0.508, 0.865],
   ice:     [A, 0.76, 0.55],
   glass:   [1.75, 0.92, 2.02],
   garnish: [0.62, 1.1, 0.18],
@@ -19,10 +19,10 @@ export const FOUND = {
 };
 export const REBUILT = {
   ...FOUND,
-  tins:    [-0.79, 0.8, 0.55],
-  juice:   [-1.0, 0.52, 0.86],
-  batch:   [-1.28, 0.52, 0.86],
-  glass:   [-1.63, 0.8, 0.55],
+  tins:    [-0.79, 0.777, 0.55],
+  juice:   [-1.0, 0.508, 0.865],
+  batch:   [-1.28, 0.508, 0.865],
+  glass:   [-1.63, 0.777, 0.55],
   garnish: [-1.5, 1.1, 0.18],
 };
 export const NAMES = {

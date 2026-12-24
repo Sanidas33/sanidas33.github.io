@@ -1,5 +1,5 @@
 /* Homepage only. The page reads fully without this file.
-   It loads the 3D station (about 150 KB compressed) only when the section is close,
+   It loads the 3D station (about 650 KB with its textures) only when the section is close,
    and only on wide screens, unless the visitor opens it themselves. */
 (function () {
   var run = document.getElementById('how');
@@ -41,7 +41,7 @@
       .then(function (m) {
         return m.mount(station, {
           // On wide screens the text column covers the left side, so the drawing is centred in what is left.
-          shift: function () { return wide.matches ? (steps[0].getBoundingClientRect().right + 16) / window.innerWidth / 2 : 0; }
+          shift: function () { return wide.matches ? (steps[1].getBoundingClientRect().right + 8) / window.innerWidth / 2 : 0; }
         });
       })
       .then(function (a) {
@@ -57,6 +57,7 @@
   function setActive(i) {
     active = i;
     steps.forEach(function (s, n) { s.classList.toggle('is-on', n === i); });
+    if (replay) replay.hidden = i === 0;
     if (api) api.go(i); else if (poster) showPoster();
   }
 
@@ -65,7 +66,7 @@
     run.classList.toggle('is-stage', stage);
     openBtn.hidden = stage || calm.matches || !webgl();
     if (api) { api.setVisible(stage && onScreen); if (stage) api.resize(); }
-    if (stage) near.observe(station.parentNode); else near.disconnect();
+    if (stage) near.observe(run); else near.disconnect();
   }
 
   // Load when the drawing is about one screen away.
@@ -75,7 +76,7 @@
       if (saver && !opened) { showPoster(); return; }
       load();
     }
-  }, { rootMargin: '500px 0px' });
+  }, { rootMargin: '700px 0px' });
 
   // Stop drawing whenever the section is off screen.
   new IntersectionObserver(function (entries) {
