@@ -539,22 +539,25 @@ export function mountStudio() {
     view.host.classList.add("is-live");
   }
 
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      const view = views.find((item) => item.host === entry.target);
-      if (!view) return;
-      view.visible = entry.isIntersecting;
-      if (view.visible) {
-        view.dirty = true;
-        paint(view);
-      }
-    });
-  }, { rootMargin: "80px 0px", threshold: 0.08 });
-  views.forEach((view) => io.observe(view.host));
-
   let last = 0;
+  let raf = 0;
+  let running = false;
+
+  function anyVisible() {
+    return views.some((view) => view.visible);
+  }
+
+  function shouldRun() {
+    return document.visibilityState !== "hidden" && anyVisible();
+  }
+
   function tick(now) {
-    requestAnimationFrame(tick);
+    if (!shouldRun()) {
+      running = false;
+      raf = 0;
+      return;
+    }
+    raf = requestAnimationFrame(tick);
     const step = now - last > 32;
     views.forEach((view) => {
       if (!view.visible) return;
@@ -571,6 +574,39 @@ export function mountStudio() {
     if (step) last = now;
   }
 
+  function startLoop() {
+    if (running || !shouldRun()) return;
+    running = true;
+    last = 0;
+    raf = requestAnimationFrame(tick);
+  }
+
+  function stopLoop() {
+    if (raf) cancelAnimationFrame(raf);
+    raf = 0;
+    running = false;
+  }
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      const view = views.find((item) => item.host === entry.target);
+      if (!view) return;
+      view.visible = entry.isIntersecting;
+      if (view.visible) {
+        view.dirty = true;
+        paint(view);
+      }
+    });
+    if (shouldRun()) startLoop();
+    else stopLoop();
+  }, { rootMargin: "80px 0px", threshold: 0.08 });
+  views.forEach((view) => io.observe(view.host));
+
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "hidden") stopLoop();
+    else startLoop();
+  });
+
   window.addEventListener("resize", () => {
     views.forEach((view) => { view.dirty = true; });
   });
@@ -581,5 +617,5 @@ export function mountStudio() {
       paint(view);
     }
   });
-  requestAnimationFrame(tick);
+  startLoop();
 }
