@@ -36,6 +36,12 @@
     }, { passive: true });
   }
 
+  document.querySelectorAll(".render").forEach(function (figure) {
+    figure.addEventListener("click", function () {
+      figure.classList.toggle("is-noted");
+    });
+  });
+
   function canUseWebGL() {
     try {
       var canvas = document.createElement("canvas");
@@ -54,16 +60,13 @@
     if (loaded) return;
     loaded = true;
     import("/assets/home/station.js").then(function (mod) {
-      var station = document.getElementById("station-canvas");
-      var equipment = document.getElementById("equipment-canvas");
-      if (station) mod.mountStation(station);
-      if (equipment) mod.mountEquipment(equipment);
+      mod.mountStudio();
     }).catch(function () {
       loaded = false;
     });
   }
 
-  var targets = [document.getElementById("operations"), document.getElementById("equipment")].filter(Boolean);
+  var targets = Array.prototype.slice.call(document.querySelectorAll("#bar-design, #operations, #trainings, #equipment"));
   if (!targets.length) return;
 
   if ("IntersectionObserver" in window) {
